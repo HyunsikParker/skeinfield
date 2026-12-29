@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skeinfield"
+version = "1.0.0"
+description = "Read short papyrus sheets inside a CT cube and place ink scores back in voxel space"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY.md"]
+dependencies = [
+  "numpy>=2.1,<3",
+  "scipy>=1.14,<2",
+  "torch>=2.8,<3",
+  "zarr>=3.1,<4",
+]
+
+[project.scripts]
+skeinfield = "skeinfield.cli:main"
+
+[tool.setuptools]
+packages = ["skeinfield"]
+
+[tool.ruff]
+line-length = 96
+target-version = "py311"

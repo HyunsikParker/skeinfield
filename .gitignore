@@ -1,0 +1,13 @@
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+.venv/
+__pycache__/
+build/
+dist/
+weights/
+*.npy
+*.pth
+*.zarr/
+*.progress.json
+.DS_Store
